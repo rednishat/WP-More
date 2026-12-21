@@ -1,0 +1,463 @@
+{
+  "description": "Bringing you the best of WordPress &amp; WP community!",
+  "name": "WP More",
+  "pages": [
+    {
+      "date": "2026-07-18T16:54:45",
+      "modified": "2026-10-16T20:27:32",
+      "slug": "about-wp-more",
+      "title": "About WP More"
+    },
+    {
+      "date": "2026-12-12T08:27:20",
+      "modified": "2026-12-12T08:27:23",
+      "slug": "why-wordpress",
+      "title": "Why WordPress"
+    }
+  ],
+  "posts": [
+    {
+      "date": "2025-02-19T13:46:54",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "%f0%9f%8c%9f-wordcamp-asia-2025-side-events-wp-gallerys-design-inspiration-why-the-wordpress-sentiment-stays-strong-despite-drama",
+      "title": "&#x1f31f; WordCamp Asia 2025 Side Events, WP Gallery’s Design Inspiration &amp; Why the WordPress Sentiment Stays Strong Despite Drama"
+    },
+    {
+      "date": "2025-01-13T14:13:55",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "%f0%9f%9a%a8-big-changes-in-wordpress-automattic-scales-back-fork-debate-heats-up-sustainability-team-dissolved-wp-more",
+      "title": "&#x1f6a8; Big Changes in WordPress: Automattic Scales Back, Fork Debate Heats Up, &amp; Sustainability Team Dissolved &#124; WP More"
+    },
+    {
+      "date": "2026-08-25T17:31:25",
+      "modified": "2026-08-25T17:31:29",
+      "slug": "6-wordcamp-us-2026-sessions-worth-your-time-and-what-i-actually-took-away-from-each",
+      "title": "6 WordCamp US 2026 Sessions Worth Your Time (and What I Actually Took Away From Each)"
+    },
+    {
+      "date": "2025-01-24T12:30:41",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "a-developers-last-stand-post-status-goes-non-profit-and-gutenberg-hits-a-milestone-wp-more",
+      "title": "A developer&#039;s last stand, Post Status goes non-profit, and Gutenberg hits a milestone &#124; WP More"
+    },
+    {
+      "date": "2024-12-27T08:20:43",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "a-new-chapter-in-wordpress-plugin-distribution-the-not-wp-repository",
+      "title": "A New Chapter in WordPress Plugin Distribution: The Not WP Repository"
+    },
+    {
+      "date": "2026-03-10T21:15:57",
+      "modified": "2026-03-10T21:20:36",
+      "slug": "ai-experiments-wp-7-0-beta-3-woocommerce-10-6-rotating-featured-plugins-and-fair-steps-back-from-wordpress-wp-more-issue-38",
+      "title": "AI Experiments, WP 7.0 Beta 3, WooCommerce 10.6, Rotating Featured Plugins, and FAIR Steps Back from WordPress | WP More &#8211; Issue 38"
+    },
+    {
+      "date": "2026-10-26T20:11:07",
+      "modified": "2026-10-26T20:11:10",
+      "slug": "ai-plugin-security-agent-ready-wordpress-automattics-layoffs-whats-next-wp-more-issue-62",
+      "title": "AI Plugin Security, Agent-Ready WordPress &amp; Automattic’s Layoffs: What’s Next? | WP More &#8211; Issue 62"
+    },
+    {
+      "date": "2026-02-10T17:34:35",
+      "modified": "2026-02-10T17:34:37",
+      "slug": "ai-tools-testing-wordpress-meetup-revival-fairs-new-paths-forward-wp-more-issue-36",
+      "title": "AI Tools &amp; Testing, WordPress Meetup Revival &amp; FAIR&#8217;s New Paths Forward | WP More &#8211; Issue 36"
+    },
+    {
+      "date": "2026-09-21T18:10:40",
+      "modified": "2026-09-21T18:10:42",
+      "slug": "automattics-week-from-hell-woo-devs-marketing-gaps-and-wordpress-security-stats-2026-wp-more-issue-57",
+      "title": "Automattic&#8217;s Week From Hell, Woo Devs Marketing Gaps, and WordPress Security Stats 2026 | WP More &#8211; Issue 57"
+    },
+    {
+      "date": "2026-06-21T14:47:56",
+      "modified": "2026-06-21T14:47:58",
+      "slug": "cern-goes-wordpress-plugin-license-money-marketing-wins-wordcamp-pay-wp-more-issue-45",
+      "title": "CERN Goes WordPress, Plugin License Money, Marketing Wins &amp; WordCamp Pay | WP More &#8211; Issue 45"
+    },
+    {
+      "date": "2026-04-09T18:42:14",
+      "modified": "2026-04-09T18:42:16",
+      "slug": "cloudflare-called-it-a-wordpress-killer-and-wordpress-community-disagreed-wp-more-issue-40",
+      "title": "Cloudflare Called It a WordPress Killer and WordPress Community Disagreed | WP More &#8211; Issue 40"
+    },
+    {
+      "date": "2022-06-06T09:24:18",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "how-many-plugins-you-can-install-on-your-wordpress-site",
+      "title": "How Many Plugins You Can Install on Your WordPress Site?"
+    },
+    {
+      "date": "2022-05-24T09:50:47",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "how-not-to-use-wordpress-name-in-your-project",
+      "title": "How not to use &#039;WordPress&#039; name in your project!"
+    },
+    {
+      "date": "2026-01-04T09:48:46",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "issue-33",
+      "title": "WordPress in 2026: Releases, Tools &amp; Traffic Trends | WP More &#8211; Issue 33"
+    },
+    {
+      "date": "2026-01-16T19:45:40",
+      "modified": "2026-01-18T19:48:53",
+      "slug": "issue-34",
+      "title": "WordPress 7.0 Drops Old PHP, Plugin Sales Struggles &amp; WordPress Security (Foundations to Hardening) | WP More &#8211; Issue 34"
+    },
+    {
+      "date": "2025-02-14T13:11:23",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "joost-de-valk-banned-human-library-returns-wordcamp-speaker-diversity-crisis-sponsorship-rules-changes-%f0%9f%93%a2-wpmore-february-14-2025",
+      "title": "Joost De Valk Banned! Human Library Returns, WordCamp Speaker Diversity Crisis &amp; Sponsorship Rules Changes &#x1f4e2; &#124; WPMore &#8211; February 14, 2025"
+    },
+    {
+      "date": "2024-12-22T20:55:39",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "leadership-crisis-rocks-wordpress-community-wpmore-monday-issue",
+      "title": "Leadership Crisis Rocks WordPress Community &#124; WPMore Monday Issue"
+    },
+    {
+      "date": "2025-10-07T16:56:48",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "local-voices-for-wordcamp-asia-woocommerces-ai-future-and-tough-lessons-learned-wp-more-issue-29",
+      "title": "Local Voices for WordCamp Asia, WooCommerce&#039;s AI Future, and Tough Lessons Learned &#124; WP More &#8211; Issue 29"
+    },
+    {
+      "date": "2025-01-31T13:18:54",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "matt-mullenweg-brings-in-top-law-firm-enterprise-wordpress-growth-%f0%9f%93%88-wpmore-january-31-2025",
+      "title": "Matt Mullenweg Brings in Top Law Firm, Enterprise WordPress Growth &#x1f4c8; WPMore &#8211; January 31, 2025"
+    },
+    {
+      "date": "2024-12-21T19:56:44",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "matt-mullenweg-declares-holiday-break-wp-scholarship-winner-whats-new-gutenberg-wordpress-weekly-digest",
+      "title": "Matt Mullenweg Declares Holiday Break, WP Scholarship Winner &amp; What&#039;s New GutenBerg &#124; WordPress Weekly Digest"
+    },
+    {
+      "date": "2026-09-14T18:04:04",
+      "modified": "2026-09-14T19:50:19",
+      "slug": "matt-mullenweg-ousted-returns-grok-finds-wp-org-malware-and-wordpress-7-2-squad-named-wp-more-issue-56",
+      "title": "Matt Mullenweg Ousted &amp; Returns, Grok Finds WP.org Malware and WordPress 7.2 Squad Named | WP More &#8211; Issue 56"
+    },
+    {
+      "date": "2024-12-24T10:27:40",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "matt-mullenweg-vs-inc-magazine",
+      "title": "Matt Mullenweg vs Inc. Magazine"
+    },
+    {
+      "date": "2024-12-26T14:05:37",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "matt-mullenwegs-christmas-joke-falls-flat-community-responds-wpmore-holiday-drama-edition",
+      "title": "Matt Mullenweg&#039;s Christmas Joke Falls Flat, Community Responds &#124; WPMore Holiday Drama Edition"
+    },
+    {
+      "date": "2026-08-31T14:00:27",
+      "modified": "2026-08-31T14:00:32",
+      "slug": "matts-wcus-keynote-form-plugin-stats-wp-rocket-backlash-wp-more-issue-54",
+      "title": "Matt&#8217;s WCUS Keynote, Form Plugin Stats, WP Rocket Backlash | WP More &#8211; Issue 54"
+    },
+    {
+      "date": "2026-10-09T20:54:27",
+      "modified": "2026-10-09T20:54:30",
+      "slug": "my-wordcamp-sylhet-2026-experience",
+      "title": "My WordCamp Sylhet 2026 Experience"
+    },
+    {
+      "date": "2026-11-10T19:43:47",
+      "modified": "2026-11-10T19:43:51",
+      "slug": "open-source-rules-wordpress-costs-churn-fixes-should-wordpress-organizers-get-paid-wp-more-issue-64",
+      "title": "Open Source Rules, WordPress Costs, Churn Fixes &amp; Should WordPress Organizers Get Paid? | WP More &#8211; Issue 64"
+    },
+    {
+      "date": "2025-01-03T12:26:46",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "plugin-check-phase-2-womens-day-events-3-major-wordcamps-coming-to-india-wpmore-january-2nd-issue",
+      "title": "Plugin Check Phase 2, Women&#039;s Day Events &amp; 3 Major WordCamps Coming to India &#124; WPMore January 2nd Issue"
+    },
+    {
+      "date": "2026-08-10T16:59:09",
+      "modified": "2026-08-10T16:59:12",
+      "slug": "plugin-gaps-woocommerce-11-0-rest-api-security-wordpress-fixes-wp-more-issue-51",
+      "title": "Plugin Gaps, WooCommerce 11.0, REST API Security &amp; WordPress Fixes | WP More &#8211; Issue 51"
+    },
+    {
+      "date": "2026-08-15T20:55:20",
+      "modified": "2026-08-15T20:55:22",
+      "slug": "plugin-reviews-developer-updates-security-patch-wp-7-2-volunteers-wp-more-issue-52",
+      "title": "Plugin Reviews, Developer Updates, Security Patch &amp; WP 7.2 Volunteers | WP More &#8211; Issue 52"
+    },
+    {
+      "date": "2026-10-19T17:56:19",
+      "modified": "2026-10-19T17:56:22",
+      "slug": "plugin-sales-down-47-6-of-europe-on-wordpress-accessibility-revert-wp-more-issue-61",
+      "title": "Plugin Sales Down, 47.6% of Europe on WordPress &amp; Accessibility Revert | WP More &#8211; Issue 61"
+    },
+    {
+      "date": "2026-07-12T05:39:04",
+      "modified": "2026-07-12T05:39:07",
+      "slug": "plugin-sales-slump-trademark-wars-theme-truths-student-contributions-rethinking-wordpress-wp-more-issue-47",
+      "title": "Plugin Sales Slump, Trademark Wars, Theme Truths, Student Contributions &amp; Rethinking WordPress | WP More &#8211; Issue 47"
+    },
+    {
+      "date": "2026-07-19T18:23:08",
+      "modified": "2026-07-26T12:52:13",
+      "slug": "plugin-shutdowns-growth-wordpress-on-tv-lifetime-deals-and-wordcamp-us-2026-wp-more-issue-48",
+      "title": "Plugin Shutdowns &amp; Growth, WordPress on TV, Lifetime Deals and WordCamp US 2026 | WP More &#8211; Issue 48"
+    },
+    {
+      "date": "2025-11-28T20:13:19",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "remembering-zeel-security-wake-up-calls-and-wordpress-7-0-wp-more-issue-31",
+      "title": "Remembering Zeel, Security Wake-Up Calls, and WordPress 7.0 &#124; WP More &#8211; Issue 31"
+    },
+    {
+      "date": "2025-01-09T13:20:39",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "security-company-patchstacks-sponsorship-rejection-sparks-wordcamp-controversy",
+      "title": "Security Company Patchstack&#039;s Sponsorship Rejection Sparks WordCamp Controversy"
+    },
+    {
+      "date": "2026-11-23T18:39:02",
+      "modified": "2026-11-23T18:39:06",
+      "slug": "shopify-to-woo-php-8-6-plugin-discovery-who-gets-wordpress-wp-more-issue-66",
+      "title": "Shopify to Woo, PHP 8.6, Plugin Discovery &amp; Who Gets .wordpress? | WP More &#8211; Issue 66"
+    },
+    {
+      "date": "2026-12-01T15:41:52",
+      "modified": "2026-12-01T18:59:08",
+      "slug": "spacefast-automattic-layoffs-wordpress-x-php-why-is-wordpress-losing-the-web-wp-more-issue-67",
+      "title": "Spacefast, Automattic Layoffs, WordPress x PHP &amp; Why Is WordPress Losing the Web? | WP More &#8211; Issue 67"
+    },
+    {
+      "date": "2024-12-14T20:20:35",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "the-latest-twist-in-wordpress-wp-engine-clears-the-air-with-acf-plugin-restoration",
+      "title": "The Latest Twist in WordPress: WP Engine Clears the Air with ACF Plugin Restoration"
+    },
+    {
+      "date": "2025-01-07T12:04:11",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "theme-wars-holiday-returns-and-fresh-tools-in-wordpress-wp-more-january-3rd-issue",
+      "title": "Theme Wars, Holiday Returns, and Fresh Tools in WordPress &#124; WP More January 3rd Issue"
+    },
+    {
+      "date": "2021-06-14T05:13:48",
+      "modified": "2026-01-04T09:56:20",
+      "slug": "welcome-to-wpmore",
+      "title": "Welcome to &quot;WPMore&quot;"
+    },
+    {
+      "date": "2024-12-20T11:46:15",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "whats-cooking-in-wordpress-20-december-2024-edition",
+      "title": "What&#039;s Cooking in WordPress? 20 December 2024 Edition"
+    },
+    {
+      "date": "2024-12-18T12:46:37",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "when-pizza-meets-tech-drama-wpdrama",
+      "title": "When Pizza Meets Tech Drama #WPDrama"
+    },
+    {
+      "date": "2025-05-24T19:14:20",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "why-were-still-wordpress-despite-everything-wpmore-issue-27",
+      "title": "Why we&#039;re still WordPress (despite everything) &#124; WPMore &#8211; Issue 27"
+    },
+    {
+      "date": "2026-10-12T19:01:01",
+      "modified": "2026-10-12T19:01:04",
+      "slug": "wordcamp-101-mcp-adapter-who-pays-for-wordpress-security-wp-more-issue-60",
+      "title": "WordCamp 101, MCP Adapter &amp; Who Pays for WordPress Security? | WP More &#8211; Issue 60"
+    },
+    {
+      "date": "2025-02-27T12:22:27",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "wordcamp-asia-2025-highlights-community-tensions-and-whats-next-for-wordpress-%f0%9f%9a%80-wp-more-25",
+      "title": "WordCamp Asia 2025 Highlights, Community Tensions, and What’s Next for WordPress &#x1f680; WP More #25"
+    },
+    {
+      "date": "2026-04-24T18:24:32",
+      "modified": "2026-04-24T18:24:35",
+      "slug": "wordcamp-asia-sets-records-matts-critique-wp-7-0-dev-drops-and-pressconf-recap-wp-more-issue-41",
+      "title": "WordCamp Asia Sets Records, Matt&#8217;s Critique, WP 7.0 Dev Drops, and PressConf Recap | WP More &#8211; Issue 41"
+    },
+    {
+      "date": "2025-01-01T05:06:34",
+      "modified": "2026-01-04T09:55:59",
+      "slug": "wordcamp-europe-2025-wceu-diversity-scholarship-wpmore-january-issue-2025",
+      "title": "WordCamp Europe 2025 &amp; WCEU Diversity Scholarship &#124; WPMore &#8211; January Issue 2025"
+    },
+    {
+      "date": "2026-06-06T20:03:56",
+      "modified": "2026-06-06T20:03:58",
+      "slug": "wordcamp-europe-2026-woo-10-8-wp-market-share-wp-more-issue-44",
+      "title": "WordCamp Europe 2026, Woo 10.8, WP Market Share &amp; More | WP More &#8211; Issue 44"
+    },
+    {
+      "date": "2026-10-04T18:55:56",
+      "modified": "2026-10-09T21:09:53",
+      "slug": "wordcamp-kathmandu-2026-experience",
+      "title": "My WordCamp Kathmandu 2026 Experience"
+    },
+    {
+      "date": "2022-05-30T10:18:10",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "wordpress-6-0-is-here",
+      "title": "WordPress 6.0 is here!"
+    },
+    {
+      "date": "2025-11-05T13:14:32",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "wordpress-6-9-beta-testing-trademark-drama-and-wordcamp-costs-wp-more-issue-30",
+      "title": "WordPress 6.9 Beta Testing, Trademark Drama, and WordCamp Costs &#124; WP More &#8211; Issue 30"
+    },
+    {
+      "date": "2025-09-27T20:28:11",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "wordpress-6-9-preview-opensource-funding-debate-and-community-challenges-wp-more-issue-28",
+      "title": "WordPress 6.9 Preview, Opensource Funding Debate, and Community Challenges &#124; WP More &#8211; Issue 28"
+    },
+    {
+      "date": "2026-03-19T13:19:38",
+      "modified": "2026-03-19T13:22:01",
+      "slug": "wordpress-7-0-beta-5-is-out-gutenberg-22-7-faster-woocommerce-stores-a-parasite-controversy-wp-more-issue-39",
+      "title": "WordPress 7.0 Beta 5 is Out, Gutenberg 22.7, Faster WooCommerce Stores, a Parasite Controversy | WP More &#8211; Issue 39"
+    },
+    {
+      "date": "2026-05-30T16:52:25",
+      "modified": "2026-05-30T16:52:28",
+      "slug": "wordpress-7-0-is-here-wceu-is-shrinking-and-ai-team-shakeup-wp-more-issue-43",
+      "title": "WordPress 7.0 is Here, WCEU is Shrinking and AI Team Shakeup | WP More &#8211; Issue 43"
+    },
+    {
+      "date": "2025-12-19T19:39:00",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "wordpress-7-0-plans-ai-apis-education-growth-more-wp-more-issue-32",
+      "title": "WordPress 7.0 Plans, AI APIs, Education Growth &amp; More &#124; WP More &#8211; Issue 32"
+    },
+    {
+      "date": "2026-05-13T16:53:10",
+      "modified": "2026-05-13T16:53:14",
+      "slug": "wordpress-7-0-rc3-rtc-cut-gutenberg-23-1-and-wordpress-org-drama-wp-more-issue-42",
+      "title": "WordPress 7.0 RC3, RTC Cut, Gutenberg 23.1, and WordPress.org Drama | WP More &#8211; Issue 42"
+    },
+    {
+      "date": "2026-02-25T20:00:06",
+      "modified": "2026-02-25T20:01:00",
+      "slug": "wordpress-7-1-beta-legal-drama-continues-and-checkoutsummit-wp-more-issue-37",
+      "title": "WordPress 7.1 Beta is here, Legal Drama Continues, and How Checkout Summit Filling up the Gap of WooConf | WP More &#8211; Issue 37"
+    },
+    {
+      "date": "2026-08-23T11:39:37",
+      "modified": "2026-08-23T11:39:40",
+      "slug": "wordpress-7-1-build-your-first-ai-plugin-and-wcus-2026-recap-wp-more-issue-53",
+      "title": "WordPress 7.1, Build Your First AI Plugin and WCUS 2026 Recap | WP More &#8211; Issue 53"
+    },
+    {
+      "date": "2026-12-16T19:35:11",
+      "modified": "2026-12-16T21:38:36",
+      "slug": "wordpress-7-2-ai-plugins-rising-wp-gives-a-hand-why-is-there-no-wordcamp-us-in-2027-wp-more-issue-69",
+      "title": "WordPress 7.2, AI Plugins Rising, WP Gives A Hand &amp; Why Is There No WordCamp US in 2027? | WP More &#8211; Issue 69"
+    },
+    {
+      "date": "2026-11-02T18:46:25",
+      "modified": "2026-11-02T18:46:29",
+      "slug": "wordpress-7-3-agents-ecommerce-security-is-ai-killing-wordpress-wp-more-issue-63",
+      "title": "WordPress 7.3 Agents, eCommerce Security, &amp; Is AI Killing WordPress? | WP More &#8211; Issue 63"
+    },
+    {
+      "date": "2026-01-30T15:04:29",
+      "modified": "2026-01-30T15:04:31",
+      "slug": "wordpress-in-2026-big-plans-big-tensions-big-risks-wp-more-issue-35",
+      "title": "WordPress in 2026: Big Plans, Big Tensions, Big Risks | WP More &#8211; Issue 35"
+    },
+    {
+      "date": "2022-06-13T11:00:49",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "wordpress-is-still-growing-summer-deal",
+      "title": "WordPress is Still Growing! (+Summer Deal)"
+    },
+    {
+      "date": "2026-07-26T12:55:10",
+      "modified": "2026-07-26T12:55:11",
+      "slug": "wordpress-market-share-ai-plugin-fake-themes-woo-11-0-plugin-data-wp-more-issue-49",
+      "title": "WordPress Market Share, AI Plugin, Fake Themes, Woo 11.0 &amp; Plugin Data | WP More &#8211; Issue 49"
+    },
+    {
+      "date": "2026-08-02T17:04:47",
+      "modified": "2026-08-02T17:04:49",
+      "slug": "wordpress-market-share-php-crisis-playground-tricks-ai-security-win-wp-more-issue-50",
+      "title": "WordPress Market Share, PHP Crisis, Playground Tricks &amp; AI Security Win | WP More &#8211; Issue 50"
+    },
+    {
+      "date": "2025-03-23T11:21:32",
+      "modified": "2026-01-04T09:55:58",
+      "slug": "wordpress-security-in-2025-wordcamp-asia-2026-visa-issue-matt-mullenweg-on-succession-wp-more-issue-26",
+      "title": "WordPress Security in 2025, WordCamp Asia 2026 Visa Issue &amp; Matt Mullenweg on Succession &#124; WP More &#8211; Issue 26"
+    },
+    {
+      "date": "2026-09-07T19:18:03",
+      "modified": "2026-09-07T19:18:05",
+      "slug": "wordpress-security-overhaul-woocommerce-11-1-and-cms-conf-wp-more-issue-55",
+      "title": "WordPress Security Overhaul, WooCommerce 11.1, and CMS Conf | WP More &#8211; Issue 55"
+    },
+    {
+      "date": "2022-09-09T05:17:56",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "wordpress-this-month-august-highlights",
+      "title": "WordPress This Month &#8211; August Highlights!"
+    },
+    {
+      "date": "2022-10-24T05:58:29",
+      "modified": "2026-01-04T09:56:19",
+      "slug": "wordpress-this-month-september-highlights",
+      "title": "WordPress this Month &#8211; September Highlights!"
+    },
+    {
+      "date": "2026-06-28T17:42:57",
+      "modified": "2026-06-28T17:43:00",
+      "slug": "wp-7-0-wraps-ai-client-news-plugin-shame-and-we-lost-om-malik-wp-more-issue-46",
+      "title": "WP 7.0 Wraps, AI Client News, Plugin Shame, and We Lost Om Malik | WP More &#8211; Issue 46"
+    },
+    {
+      "date": "2026-09-29T19:03:24",
+      "modified": "2026-09-29T19:03:26",
+      "slug": "wp-7-1-2-fix-7-2-roadmap-ai-agents-wp-engine-ruling-wp-more-issue-58",
+      "title": "WP 7.1.2 Fix, 7.2 Roadmap, AI Agents, WP Engine Ruling | WP More &#8211; Issue 58"
+    },
+    {
+      "date": "2026-10-07T19:34:47",
+      "modified": "2026-10-07T19:35:40",
+      "slug": "wp-7-1-3-checkout-summit-plugin-pricing-cant-work-like-this-wp-more-issue-59",
+      "title": "WP 7.1.3, Checkout Summit, Plugin Pricing Can’t Work Like This | WP More &#8211; Issue 59"
+    },
+    {
+      "date": "2026-12-08T17:28:39",
+      "modified": "2026-12-08T17:28:42",
+      "slug": "wp-marketing-fight-ai-first-hiring-why-do-only-22-of-new-sites-pick-wordpress-wp-more-issue-68",
+      "title": "WP Marketing Fight, AI-First Hiring, &amp; Why Do Only 22% of New Sites Pick WordPress? | WP More &#8211; Issue 68"
+    },
+    {
+      "date": "2026-11-17T19:25:54",
+      "modified": "2026-11-17T19:29:08",
+      "slug": "wp-product-advice-for-2027-ans-php2shell-and-why-do-ai-agents-skip-wordpress-wp-more-issue-65",
+      "title": "WP Product Advice for 2027, ANS &amp; PHP2Shell and Why Do AI Agents Skip WordPress? | WP More &#8211; Issue 65"
+    },
+    {
+      "date": "2024-12-17T12:35:55",
+      "modified": "2026-01-04T09:56:18",
+      "slug": "wpmore-special-edition-state-of-the-word-2024-from-tokyo",
+      "title": "WPMore Special Edition: State of the Word 2024 from Tokyo"
+    }
+  ],
+  "site": "https://wpmore.net",
+  "sitemap_urls": [
+    "https://wpmore.net/sitemap-post-type-page.xml",
+    "https://wpmore.net/sitemap-post-type-post.xml"
+  ]
+}
